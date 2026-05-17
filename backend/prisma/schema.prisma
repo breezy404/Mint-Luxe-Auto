@@ -1,0 +1,56 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  email     String   @unique
+  password  String
+  name      String?
+  role      String   @default("admin")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Car {
+  id          Int        @id @default(autoincrement())
+  brand       String
+  model       String
+  year        Int
+  price       Float
+  mileage     Int
+  engine      String
+  category    String     // "new" or "used"
+  description String     @db.Text
+  images      CarImage[]
+  bookings    Booking[]
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+}
+
+model CarImage {
+  id    Int    @id @default(autoincrement())
+  url   String
+  car   Car    @relation(fields: [carId], references: [id], onDelete: Cascade)
+  carId Int
+}
+
+model Booking {
+  id        Int      @id @default(autoincrement())
+  name      String
+  phone     String
+  message   String   @db.Text
+  status    String   @default("pending") // "pending", "confirmed", "treated"
+  car       Car      @relation(fields: [carId], references: [id])
+  carId     Int
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}

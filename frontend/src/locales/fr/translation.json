@@ -1,0 +1,108 @@
+{
+  "nav": {
+    "inventory": "Inventaire",
+    "contact": "Contact",
+    "login": "Connexion",
+    "admin": "Tableau de Bord"
+  },
+  "home": {
+    "title": "Élégance Inégalée",
+    "subtitle": "Découvrez le summum du luxe automobile avec notre collection exclusive de véhicules de classe mondiale.",
+    "ctaView": "Explorer l'Inventaire",
+    "ctaContact": "Contactez-nous"
+  },
+  "inventory": {
+    "title": "Inventaire Exquis",
+    "subtitle": "Explorez notre sélection de véhicules de haute performance et de luxe.",
+    "searchPlaceholder": "Rechercher par marque ou modèle...",
+    "allCategories": "Toutes les Catégories",
+    "newArrivals": "Nouveautés",
+    "preOwned": "Occasions Premium",
+    "newest": "Plus Récents",
+    "priceLowHigh": "Prix : Croissant",
+    "priceHighLow": "Prix : Décroissant",
+    "noResults": "Aucun véhicule trouvé.",
+    "tryAdjusting": "Essayez d'ajuster vos filtres ou termes de recherche."
+  },
+  "carDetails": {
+    "back": "Retour à l'Inventaire",
+    "msrp": "Prix de base",
+    "year": "Année",
+    "mileage": "Kilométrage",
+    "engine": "Moteur",
+    "category": "Catégorie",
+    "brandNew": "Neuf",
+    "certified": "Certifié Premium",
+    "description": "Description",
+    "bookTestDrive": "Réserver un Essai",
+    "notFound": "Véhicule non trouvé"
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "subtitle": "Nous sommes là pour vous assister dans vos besoins automobiles de luxe.",
+    "getInTouch": "Contactez-nous",
+    "phone": "Téléphone",
+    "email": "E-mail",
+    "showroom": "Showroom",
+    "chatWhatsApp": "Discuter sur WhatsApp",
+    "sendMessage": "Envoyer un Message",
+    "fullName": "Nom Complet",
+    "subject": "Sujet",
+    "message": "Message",
+    "sendButton": "Envoyer le Message",
+    "success": "Votre message a été envoyé. Nous vous répondrons sous peu."
+  },
+  "booking": {
+    "modalTitle": "Planifier un Essai",
+    "confirmButton": "Confirmer la Demande",
+    "sending": "Envoi en cours...",
+    "success": "Demande de réservation pour {{carName}} envoyée avec succès !",
+    "error": "Échec de l'envoi de la demande. Veuillez réessayer.",
+    "preferredDate": "Date Souhaitée"
+  },
+  "admin": {
+    "cars": "Véhicules",
+    "bookings": "Réservations",
+    "logout": "Déconnexion",
+    "vehicleInventory": "Inventaire des Véhicules",
+    "addNew": "Ajouter un Véhicule",
+    "tableVehicle": "Véhicule",
+    "tableYear": "Année",
+    "tablePrice": "Prix",
+    "tableCategory": "Catégorie",
+    "tableActions": "Actions",
+    "tableCustomer": "Client",
+    "tableDate": "Date",
+    "tableStatus": "Statut",
+    "bookingRequests": "Demandes de Réservation",
+    "statusPending": "En attente",
+    "statusConfirmed": "Confirmé",
+    "statusCancelled": "Annulé",
+    "deleteConfirm": "Êtes-vous sûr de vouloir supprimer ce véhicule ?",
+    "carDeleted": "Véhicule supprimé",
+    "statusUpdated": "Statut mis à jour",
+    "loadCarsError": "Échec du chargement des véhicules",
+    "loadBookingsError": "Échec du chargement des réservations",
+    "deleteCarError": "Échec de la suppression",
+    "updateStatusError": "Échec de la mise à jour du statut"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "success": "Succès",
+    "viewDetails": "VOIR DÉTAILS",
+    "startingAt": "À partir de",
+    "optional": "Optionnel"
+  },
+  "footer": {
+    "explore": "Explorer",
+    "company": "Entreprise",
+    "newsletter": "La Newsletter",
+    "newsletterSubtitle": "Rejoignez notre cercle restreint pour un accès exclusif à nos dernières collections.",
+    "newsletterPlaceholder": "Votre adresse e-mail",
+    "story": "Notre Histoire",
+    "bespoke": "Services Sur Mesure",
+    "privacy": "Politique de Confidentialité",
+    "terms": "Conditions d'Utilisation"
+  }
+}
